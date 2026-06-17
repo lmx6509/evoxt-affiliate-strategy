@@ -1,0 +1,1 @@
+# evoxt-affiliate-strategy
